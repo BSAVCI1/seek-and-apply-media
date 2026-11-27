@@ -1,0 +1,59 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 400 500] /Resources << /Font << /F1 7 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 256 >>
+stream
+0.08 0.24 0.19 rg
+0 0 400 12 re f
+0 488 400 12 re f
+0.73 0.60 0.33 rg
+40 390 320 3 re f
+0.08 0.24 0.19 rg
+BT /F1 25 Tf 40 315 Td (TECHNICAL TEST) Tj ET
+BT /F1 16 Tf 40 280 Td (DO NOT PUBLISH) Tj ET
+BT /F1 12 Tf 40 60 Td (Page 1 of 2 - media fixture) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 400 500] /Resources << /Font << /F1 7 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 256 >>
+stream
+0.08 0.24 0.19 rg
+0 0 400 12 re f
+0 488 400 12 re f
+0.73 0.60 0.33 rg
+40 390 320 3 re f
+0.08 0.24 0.19 rg
+BT /F1 25 Tf 40 315 Td (TECHNICAL TEST) Tj ET
+BT /F1 16 Tf 40 280 Td (DO NOT PUBLISH) Tj ET
+BT /F1 12 Tf 40 60 Td (Page 2 of 2 - media fixture) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000553 00000 n 
+0000000679 00000 n 
+0000000985 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1055
+%%EOF
